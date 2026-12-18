@@ -12,7 +12,7 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
-// Empire States Building
+// Empire State Building Outline
 line(7, 398, 56, 194)
 line(56, 194, 63, 194)
 line(63, 194, 72, 151)
@@ -33,8 +33,12 @@ line(138, 176, 142, 176)
 line(142, 176, 145, 184)
 line(145, 184, 140, 205)
 line(145, 215, 140, 205)
+line(145, 215, 110, 400)
 
-
+//Empire State Building Fill
+fill(0, 0, 0);
+quad(56, 194, 146, 218, 110, 400, 7, 400)
+quad(140, 147,  82, 153, 147, 218, 65, 195)
 
 
   
