@@ -1,5 +1,6 @@
 body {
- background-color: black;
+ background-color: rgb(255, 0, 0);
+ color: white;
 }
 
 html{
@@ -9,13 +10,13 @@ html{
 
 #myCanvas {
   border-radius: 30px;
-  border: 15px double rgb(0, 0, 0);
+  border: 15px double rgb(255, 44, 44);
 }
 
 .container{
   display: flex;
   flex-wrap: wrap;
-  background-color: white;
+  background-color: rgb(75, 0, 0);
   justify-content: space-around;
   align-items: flex-start;
   padding-bottom: 60px;
@@ -27,7 +28,7 @@ html{
   width: 400px;
   object-fit: cover;
   border-radius: 30px;
-  border: 15px double rgb(0, 0, 0);
+  border: 15px double rgb(255, 0, 0);
 }
 
 h1{
@@ -36,7 +37,7 @@ h1{
 }
 
 h2{
-  color: black;
+  color: rgb(255, 255, 255);
 }
 
 #start{
