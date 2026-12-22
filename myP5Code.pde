@@ -26,6 +26,7 @@ quad(0, 0, 400, 0, 400, 40, 0, 145)
 
 // Empire State Building Outline
 stroke(0, 0, 0);
+strokeWeight(5)
 line(7, 398, 56, 194)
 line(56, 194, 63, 194)
 line(63, 194, 72, 151)
@@ -71,6 +72,7 @@ stroke(60, 60, 60)
 quad(258, 218, 281, 224, 278, 247, 254, 241)
 fill(120, 120, 120)
 stroke(240, 240, 240)
+strokeWeight(6)
 quad(278, 247, 254, 241, 205, 261, 197, 400)
 stroke(120, 120, 120)
 quad(276, 247, 331, 260, 328, 400, 195, 400)
@@ -78,6 +80,7 @@ quad(276, 247, 331, 260, 328, 400, 195, 400)
 //Tseng Kwong Chi Face
 fill(200, 200, 200)
 stroke(60, 60, 60)
+strokeWeight(4)
 ellipse(267, 189, 60, 78)
 fill(0, 0, 0)
 stroke(0, 0, 0)
